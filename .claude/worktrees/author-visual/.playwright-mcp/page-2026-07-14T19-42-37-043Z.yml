@@ -1,0 +1,375 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "ALF Está Offline - Início" [ref=e6] [cursor=pointer]:
+        - /url: "#inicio"
+        - generic [ref=e7]: ALF Está Offline
+      - navigation [ref=e13]:
+        - link "Início" [ref=e14] [cursor=pointer]:
+          - /url: "#inicio"
+        - link "O Livro" [ref=e15] [cursor=pointer]:
+          - /url: "#livro"
+        - link "Projeto Educacional" [ref=e16] [cursor=pointer]:
+          - /url: "#projeto"
+        - link "Metodologia" [ref=e17] [cursor=pointer]:
+          - /url: "#metodologia"
+        - link "BNCC" [ref=e18] [cursor=pointer]:
+          - /url: "#bncc"
+        - link "Autor" [ref=e19] [cursor=pointer]:
+          - /url: "#autor"
+        - link "Contato" [ref=e20] [cursor=pointer]:
+          - /url: "#contato"
+      - link "Falar no WhatsApp - 5535984377973" [ref=e22] [cursor=pointer]:
+        - /url: https://wa.me/5535984377973?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20Projeto%20ALF%20Est%C3%A1%20Offline.%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es.
+        - text: Falar no WhatsApp
+  - main [ref=e25]:
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - generic [ref=e33]: Projeto Educacional
+          - heading "ALF Está Offline" [level=1] [ref=e42]
+          - paragraph [ref=e43]: Uma jornada literária para reconectar estudantes, famílias e escolas em uma era dominada pelas telas.
+          - paragraph [ref=e44]: Um projeto educacional que une literatura, competências socioemocionais e cultura digital consciente para o Ensino Fundamental II.
+          - generic [ref=e45]: Não substitua presença por presentes!
+          - generic [ref=e47]:
+            - link "Solicitar apresentação" [ref=e48] [cursor=pointer]:
+              - /url: "#contato"
+            - link "Conhecer o projeto" [ref=e49] [cursor=pointer]:
+              - /url: "#projeto"
+        - img "Capa do livro ALF Está Offline, de Fabrício Lopes" [ref=e54]
+      - link "Rolar para próxima seção" [ref=e55] [cursor=pointer]:
+        - /url: "#problema"
+        - generic [ref=e56]: Conhecer
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - heading "O problema que precisamos enfrentar" [level=2] [ref=e62]
+        - paragraph [ref=e63]: Enquanto a tecnologia promete aproximar, muitas famílias estão cada vez mais distantes dentro da própria casa.
+      - paragraph [ref=e65]: “A tecnologia, que prometia conectar as pessoas, estava criando uma barreira invisível entre elas.”
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - heading "Uso excessivo de telas" [level=3] [ref=e72]
+          - paragraph [ref=e73]: Horas diárias absorvidas por notificações, jogos e redes sociais.
+        - generic [ref=e74]:
+          - heading "Isolamento social" [level=3] [ref=e81]
+          - paragraph [ref=e82]: Estudantes fisicamente presentes, mas emocionalmente distantes.
+        - generic [ref=e83]:
+          - heading "Ansiedade" [level=3] [ref=e93]
+          - paragraph [ref=e94]: Pressão constante de comparação e estímulos digitais ininterruptos.
+        - generic [ref=e95]:
+          - heading "Dificuldade de concentração" [level=3] [ref=e99]
+          - paragraph [ref=e100]: Fragmentação da atenção e resistência à leitura prolongada.
+        - generic [ref=e101]:
+          - heading "Enfraquecimento dos vínculos familiares" [level=3] [ref=e107]
+          - paragraph [ref=e108]: Pais e filhos dividem o mesmo teto, mas não a mesma vida.
+        - generic [ref=e109]:
+          - heading "Redução dos hábitos de leitura" [level=3] [ref=e113]
+          - paragraph [ref=e114]: Leitura perde espaço para conteúdos rápidos e superficiais.
+        - generic [ref=e115]:
+          - heading "Dificuldade de comunicação presencial" [level=3] [ref=e121]
+          - paragraph [ref=e122]: Conversas presenciais são substituídas por mensagens e reações.
+    - generic [ref=e125]:
+      - generic [ref=e126]: Reflexão
+      - blockquote [ref=e127]: “A casa, que deveria ser um lar, tornara-se uma ilha de solidão.”
+    - generic [ref=e130]:
+      - img "Capa do livro ALF Está Offline" [ref=e134]
+      - generic [ref=e135]:
+        - heading "Uma narrativa para despertar famílias" [level=2] [ref=e137]
+        - paragraph [ref=e138]: "Alf é um garoto como tantos da sua geração: encontrou nos jogos e nas redes sociais a atenção e o pertencimento que faltavam na vida real."
+        - paragraph [ref=e139]: A história convida pais, filhos e educadores a refletirem sobre presença, propósito, vínculos e reconexão. Mais do que uma narrativa juvenil, é um chamado à escuta e ao encontro.
+        - blockquote [ref=e140]:
+          - paragraph [ref=e144]: Estamos ONLINE nas redes e OFFLINE para a conexão com a vida real.
+        - link "Ver amostra de leitura" [ref=e146] [cursor=pointer]:
+          - /url: "#contato"
+    - generic [ref=e148]:
+      - generic [ref=e149]:
+        - 'heading "Mais que um livro: uma experiência pedagógica completa" [level=2] [ref=e150]'
+        - paragraph [ref=e151]: O projeto transforma a leitura em uma experiência de formação humana, com aplicação orientada em sala de aula.
+      - generic [ref=e152]:
+        - generic [ref=e153]:
+          - heading "Livro do estudante" [level=3] [ref=e157]
+          - paragraph [ref=e158]: Narrativa completa de Alf Está Offline, escrita para provocar reflexão e diálogo.
+        - generic [ref=e159]:
+          - heading "Guia pedagógico do professor" [level=3] [ref=e164]
+          - paragraph [ref=e165]: Mais de 250 páginas com mediação capítulo a capítulo, planejamento e avaliação.
+        - generic [ref=e166]:
+          - heading "Parecer técnico pedagógico" [level=3] [ref=e171]
+          - paragraph [ref=e172]: Documento para subsidiar Secretarias de Educação, conselhos e coordenações.
+        - generic [ref=e173]:
+          - heading "Material de apoio" [level=3] [ref=e177]
+          - paragraph [ref=e178]: Fichas, rubricas, cronogramas e instrumentos de acompanhamento da jornada.
+        - generic [ref=e179]:
+          - heading "Atividades interdisciplinares" [level=3] [ref=e185]
+          - paragraph [ref=e186]: Conexões com língua portuguesa, arte, ciências humanas e projetos de vida.
+        - generic [ref=e187]:
+          - heading "Avaliação formativa" [level=3] [ref=e193]
+          - paragraph [ref=e194]: Registros contínuos que valorizam o processo e o desenvolvimento do estudante.
+    - generic [ref=e196]:
+      - heading "Público-alvo" [level=2] [ref=e198]
+      - generic [ref=e199]:
+        - generic [ref=e200]: 6º ano
+        - generic [ref=e206]: 7º ano
+        - generic [ref=e212]: 8º ano
+        - generic [ref=e218]: 9º ano
+        - generic [ref=e224]: Escolas de tempo integral
+        - generic [ref=e232]: Projetos sociais
+        - generic [ref=e240]: Bibliotecas
+        - generic [ref=e245]: Escolas confessionais
+        - generic [ref=e252]: Redes públicas e privadas
+    - generic [ref=e260]:
+      - heading "Objetivos" [level=2] [ref=e262]
+      - generic [ref=e263]:
+        - generic [ref=e264]:
+          - text: Objetivo geral
+          - paragraph [ref=e265]: Desenvolver competências leitoras, socioemocionais e cidadãs por meio da literatura, promovendo reflexões sobre relações humanas, equilíbrio no uso das tecnologias, convivência familiar, protagonismo juvenil e projeto de vida.
+        - generic [ref=e266]:
+          - text: Objetivos específicos
+          - list [ref=e267]:
+            - listitem [ref=e268]:
+              - generic [ref=e271]: Fortalecer o hábito da leitura
+            - listitem [ref=e272]:
+              - generic [ref=e275]: Desenvolver interpretação textual
+            - listitem [ref=e276]:
+              - generic [ref=e279]: Estimular pensamento crítico
+            - listitem [ref=e280]:
+              - generic [ref=e283]: Promover cultura digital consciente
+            - listitem [ref=e284]:
+              - generic [ref=e287]: Fortalecer vínculos familiares
+            - listitem [ref=e288]:
+              - generic [ref=e291]: Desenvolver empatia
+            - listitem [ref=e292]:
+              - generic [ref=e295]: Estimular comunicação respeitosa
+            - listitem [ref=e296]:
+              - generic [ref=e299]: Incentivar protagonismo juvenil
+            - listitem [ref=e300]:
+              - generic [ref=e303]: Favorecer projeto de vida
+    - generic [ref=e305]:
+      - generic [ref=e306]:
+        - heading "Mediação Literária Reflexiva" [level=2] [ref=e307]
+        - paragraph [ref=e308]: "Cada capítulo do livro é desenvolvido em cinco momentos pedagógicos:"
+      - generic [ref=e311]:
+        - generic [ref=e312]:
+          - generic [ref=e313]:
+            - heading "Sensibilização" [level=3] [ref=e314]
+            - paragraph [ref=e315]: Preparação emocional e cognitiva do estudante para o tema do capítulo.
+          - generic [ref=e316]: "01"
+          - paragraph [ref=e319]: Preparação emocional e cognitiva do estudante para o tema do capítulo.
+        - generic [ref=e320]:
+          - generic [ref=e321]:
+            - heading "Leitura Compartilhada" [level=3] [ref=e322]
+            - paragraph [ref=e323]: Leitura orientada pelo professor, com pausas e escuta ativa.
+          - generic [ref=e324]: "02"
+          - paragraph [ref=e327]: Leitura orientada pelo professor, com pausas e escuta ativa.
+        - generic [ref=e328]:
+          - generic [ref=e329]:
+            - heading "Mediação" [level=3] [ref=e330]
+            - paragraph [ref=e331]: Perguntas abertas, rodas de conversa e reflexões coletivas.
+          - generic [ref=e332]: "03"
+          - paragraph [ref=e335]: Perguntas abertas, rodas de conversa e reflexões coletivas.
+        - generic [ref=e336]:
+          - generic [ref=e337]:
+            - heading "Atividade Prática" [level=3] [ref=e338]
+            - paragraph [ref=e339]: Aplicação dos valores trabalhados na narrativa em projetos e exercícios.
+          - generic [ref=e340]: "04"
+          - paragraph [ref=e343]: Aplicação dos valores trabalhados na narrativa em projetos e exercícios.
+        - generic [ref=e344]:
+          - generic [ref=e345]:
+            - heading "Diário de Bordo" [level=3] [ref=e346]
+            - paragraph [ref=e347]: Registro pessoal da aprendizagem e do autoconhecimento.
+          - generic [ref=e348]: "05"
+          - paragraph [ref=e351]: Registro pessoal da aprendizagem e do autoconhecimento.
+    - generic [ref=e353]:
+      - heading "Quatro dimensões integradas" [level=2] [ref=e355]
+      - generic [ref=e356]:
+        - generic [ref=e357]:
+          - heading "Literária" [level=3] [ref=e361]
+          - paragraph [ref=e362]: Formação de leitores com gosto pela leitura e pelo diálogo com textos.
+        - generic [ref=e363]:
+          - heading "Cognitiva" [level=3] [ref=e373]
+          - paragraph [ref=e374]: Interpretação, argumentação e pensamento crítico sobre questões reais.
+        - generic [ref=e375]:
+          - heading "Socioemocional" [level=3] [ref=e379]
+          - paragraph [ref=e380]: Empatia, autoconhecimento e convivência respeitosa.
+        - generic [ref=e381]:
+          - heading "Formação humana" [level=3] [ref=e388]
+          - paragraph [ref=e389]: Projeto de vida, família, propósito e responsabilidade.
+    - generic [ref=e391]:
+      - generic [ref=e392]:
+        - heading "Alinhamento à BNCC" [level=2] [ref=e393]
+        - paragraph [ref=e394]: O projeto dialoga com competências essenciais da BNCC e pode apoiar ações de leitura, convivência, cidadania e desenvolvimento integral.
+      - generic [ref=e395]:
+        - generic [ref=e396]: Linguagens
+        - generic [ref=e397]: Projeto de Vida
+        - generic [ref=e398]: Cultura Digital
+        - generic [ref=e399]: Comunicação
+        - generic [ref=e400]: Argumentação
+        - generic [ref=e401]: Responsabilidade
+        - generic [ref=e402]: Autoconhecimento
+        - generic [ref=e403]: Empatia
+        - generic [ref=e404]: Cooperação
+        - generic [ref=e405]: Cidadania
+    - generic [ref=e407]:
+      - generic [ref=e408]:
+        - heading "Implementação" [level=2] [ref=e409]
+        - paragraph [ref=e410]: "Sugestão de cronograma para escolas e secretarias:"
+      - list [ref=e413]:
+        - listitem [ref=e414]:
+          - generic [ref=e415]: "1"
+          - paragraph [ref=e417]: Apresentação do projeto à equipe gestora
+        - listitem [ref=e418]:
+          - generic [ref=e419]: "2"
+          - paragraph [ref=e421]: Formação dos professores
+        - listitem [ref=e422]:
+          - generic [ref=e423]: "3"
+          - paragraph [ref=e425]: Distribuição dos livros
+        - listitem [ref=e426]:
+          - generic [ref=e427]: "4"
+          - paragraph [ref=e429]: Aplicação semanal dos capítulos
+        - listitem [ref=e430]:
+          - generic [ref=e431]: "5"
+          - paragraph [ref=e433]: Atividades interdisciplinares
+        - listitem [ref=e434]:
+          - generic [ref=e435]: "6"
+          - paragraph [ref=e437]: Participação das famílias
+        - listitem [ref=e438]:
+          - generic [ref=e439]: "7"
+          - paragraph [ref=e441]: Culminância do projeto
+        - listitem [ref=e442]:
+          - generic [ref=e443]: "8"
+          - paragraph [ref=e445]: Avaliação institucional
+    - generic [ref=e447]:
+      - heading "Resultados esperados" [level=2] [ref=e449]
+      - generic [ref=e450]:
+        - generic [ref=e451]:
+          - heading "Aumento do interesse pela leitura" [level=3] [ref=e455]
+          - paragraph [ref=e456]: Estudantes mais engajados com livros e narrativas significativas.
+        - generic [ref=e457]:
+          - heading "Melhoria da interpretação textual" [level=3] [ref=e462]
+          - paragraph [ref=e463]: Leitura mais atenta, argumentativa e crítica.
+        - generic [ref=e464]:
+          - heading "Maior participação dos estudantes" [level=3] [ref=e471]
+          - paragraph [ref=e472]: Aulas com mais troca, escuta e protagonismo juvenil.
+        - generic [ref=e473]:
+          - heading "Desenvolvimento de competências socioemocionais" [level=3] [ref=e477]
+          - paragraph [ref=e478]: Autoconhecimento, empatia e regulação emocional.
+        - generic [ref=e479]:
+          - heading "Maior diálogo entre escola e família" [level=3] [ref=e483]
+          - paragraph [ref=e484]: Conexão mais estreita entre casa, escola e comunidade.
+        - generic [ref=e485]:
+          - heading "Uso mais consciente das tecnologias" [level=3] [ref=e492]
+          - paragraph [ref=e493]: Reflexão sobre hábitos digitais e escolhas saudáveis.
+        - generic [ref=e494]:
+          - heading "Fortalecimento da cultura de convivência" [level=3] [ref=e498]
+          - paragraph [ref=e499]: Ambiente escolar mais acolhedor e respeitoso.
+        - generic [ref=e500]:
+          - heading "Ampliação do protagonismo estudantil" [level=3] [ref=e505]
+          - paragraph [ref=e506]: Jovens mais preparados para refletir e agir sobre suas vidas.
+    - generic [ref=e509]:
+      - img "Foto de Fabrício Lopes" [ref=e513]
+      - generic [ref=e514]:
+        - heading "Sobre o Autor" [level=2] [ref=e516]
+        - heading "Fabrício Lopes" [level=3] [ref=e517]
+        - paragraph [ref=e518]: Fabrício Lopes é psicanalista, empresário, escritor e criador do Projeto OFFLINE. Autor de Vida de Craque e O Toque, dedica sua trajetória a ajudar pessoas a desenvolverem seu potencial, encontrarem propósito e restaurarem vínculos.
+        - paragraph [ref=e519]: Sua própria história de superação se tornou base para uma mensagem de esperança, restauração e transformação. Com sensibilidade e autoridade, Fabrício construiu uma proposta literária e pedagógica que fala diretamente com estudantes, famílias e educadores.
+        - generic [ref=e520]:
+          - link "Conhecer o autor" [ref=e521] [cursor=pointer]:
+            - /url: https://instagram.com/vidacraque
+          - link "Falar com Fabrício - 5535984377973" [ref=e522] [cursor=pointer]:
+            - /url: https://wa.me/5535984377973?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20Projeto%20ALF%20Est%C3%A1%20Offline.%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es.
+            - text: Falar com Fabrício
+    - generic [ref=e527]:
+      - paragraph [ref=e528]: “O desafio não é se conectar no mundo digital. O maior desafio é se conectar no mundo pessoal.”
+      - heading "Leve o Projeto ALF Está Offline para sua escola ou rede de ensino" [level=2] [ref=e529]
+      - paragraph [ref=e530]: Uma proposta pronta para implantação, com livro, guia pedagógico, material de apoio e metodologia estruturada para professores e estudantes.
+      - generic [ref=e531]:
+        - link "Solicitar proposta" [ref=e532] [cursor=pointer]:
+          - /url: "#contato"
+        - link "Agendar apresentação" [ref=e533] [cursor=pointer]:
+          - /url: "#contato"
+        - link "Falar no WhatsApp - 5535984377973" [ref=e534] [cursor=pointer]:
+          - /url: https://wa.me/5535984377973?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20Projeto%20ALF%20Est%C3%A1%20Offline.%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es.
+          - text: Falar no WhatsApp
+    - generic [ref=e538]:
+      - generic [ref=e539]:
+        - heading "Entre em contato" [level=2] [ref=e540]
+        - paragraph [ref=e541]: Preencha os dados abaixo e nossa equipe retornará em breve.
+      - generic [ref=e542]:
+        - generic [ref=e543]:
+          - generic [ref=e544]:
+            - text: Nome
+            - textbox "Nome" [ref=e545]:
+              - /placeholder: Seu nome
+          - generic [ref=e546]:
+            - text: Instituição
+            - textbox "Instituição" [ref=e547]:
+              - /placeholder: Nome da instituição
+          - generic [ref=e548]:
+            - text: Cidade/Estado
+            - textbox "Cidade/Estado" [ref=e549]
+          - generic [ref=e550]:
+            - text: Telefone/WhatsApp
+            - textbox "Telefone/WhatsApp" [ref=e551]:
+              - /placeholder: (35) 9 0000-0000
+        - generic [ref=e552]:
+          - text: E-mail
+          - textbox "E-mail" [ref=e553]:
+            - /placeholder: seu@email.com
+        - generic [ref=e554]:
+          - text: Tipo de interesse
+          - combobox "Tipo de interesse" [ref=e555]:
+            - option "Selecione uma opção" [disabled] [selected]
+            - option "Escola"
+            - option "Secretaria de Educação"
+            - option "Projeto social"
+            - option "Família"
+            - option "Outro"
+        - generic [ref=e556]:
+          - text: Mensagem
+          - textbox "Mensagem" [ref=e557]:
+            - /placeholder: Como podemos ajudar?
+        - button "Enviar interesse" [ref=e558]
+        - paragraph [ref=e559]:
+          - text: Ao enviar, você será redirecionado para o WhatsApp
+          - strong [ref=e560]: "5535984377973"
+          - text: .
+  - contentinfo [ref=e561]:
+    - generic [ref=e562]:
+      - generic [ref=e563]:
+        - generic [ref=e564]:
+          - heading "ALF Está Offline" [level=3] [ref=e565]
+          - paragraph [ref=e566]: Projeto Educacional · Fabrício Lopes
+          - generic [ref=e567]:
+            - link "(35) 9 8437 7973" [ref=e568] [cursor=pointer]:
+              - /url: https://wa.me/5535984377973
+            - link "@vidacraque" [ref=e571] [cursor=pointer]:
+              - /url: https://instagram.com/vidacraque
+            - link "vidacraque.com.br" [ref=e575] [cursor=pointer]:
+              - /url: https://vidacraque.com.br
+        - generic [ref=e576]:
+          - heading "Links rápidos" [level=4] [ref=e577]
+          - list [ref=e578]:
+            - listitem [ref=e579]:
+              - link "Início" [ref=e580] [cursor=pointer]:
+                - /url: "#inicio"
+            - listitem [ref=e581]:
+              - link "O Livro" [ref=e582] [cursor=pointer]:
+                - /url: "#livro"
+            - listitem [ref=e583]:
+              - link "Projeto Educacional" [ref=e584] [cursor=pointer]:
+                - /url: "#projeto"
+            - listitem [ref=e585]:
+              - link "Metodologia" [ref=e586] [cursor=pointer]:
+                - /url: "#metodologia"
+            - listitem [ref=e587]:
+              - link "Autor" [ref=e588] [cursor=pointer]:
+                - /url: "#autor"
+            - listitem [ref=e589]:
+              - link "Contato" [ref=e590] [cursor=pointer]:
+                - /url: "#contato"
+        - generic [ref=e591]:
+          - heading "Contato" [level=4] [ref=e592]
+          - paragraph [ref=e593]: Quer levar o projeto para sua escola, secretaria ou instituição?
+          - link "Falar no WhatsApp" [ref=e594] [cursor=pointer]:
+            - /url: "#contato"
+      - generic [ref=e595]: © 2026 ALF Está Offline. Todos os direitos reservados.
+  - link "Falar no WhatsApp - 5535984377973" [ref=e596] [cursor=pointer]:
+    - /url: https://wa.me/5535984377973?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20Projeto%20ALF%20Est%C3%A1%20Offline.%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es.
